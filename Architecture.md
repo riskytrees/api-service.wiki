@@ -16,10 +16,6 @@ The API will be described using OpenAPI v3. The API should be considered the "tr
 
 **Deployment Model:** Containerized via Docker. Deployed directly on AWS EC2 with an AWS Elastic Load Balancer to terminate HTTPs.
 
-### Logical Relationships
-
-TBD
-
 
 ## Web Frontend
 
